@@ -1,0 +1,5 @@
+{
+  "name": "BAE.CX  login",
+  "description": "A seamless, multi-step authentication and onboarding flow featuring phone login, OTP verification, and interest personalization powered by Gemini.",
+  "requestFramePermissions": []
+}
